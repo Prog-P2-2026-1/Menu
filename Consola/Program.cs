@@ -20,6 +20,10 @@
                         Console.Clear();
                         OpcionResta();
                         break;
+                    case "3":
+                        Console.Clear();
+                        OpcionMultiplicar();
+                        break;
                     case "0":
                         Console.WriteLine("Saliendo");
                         break;
@@ -36,6 +40,7 @@
             Console.WriteLine("MENU");
             Console.WriteLine("1 - Suma");
             Console.WriteLine("2 - Resta");
+            Console.WriteLine("3 - Multiplicacion");
             Console.WriteLine("0 - Salir");
         }
 
@@ -95,6 +100,17 @@
             int num1 = PedirEntero("Ingrese un numero: ");
             int num2 = PedirEntero("Ingrese otro numero: ");
             Console.WriteLine($"La resta de ambos es {num1 - num2}");
+            PressToContinue();
+        }
+
+        static void OpcionMultiplicar()
+        {
+            Console.WriteLine("Multiplicación");
+            Console.WriteLine();
+
+            int num1 = PedirEntero("Ingrese un numero: ");
+            int num2 = PedirEntero("Ingrese otro numero: ");
+            Console.WriteLine($"El producto de ambos es {num1 * num2}");
             PressToContinue();
         }
 
